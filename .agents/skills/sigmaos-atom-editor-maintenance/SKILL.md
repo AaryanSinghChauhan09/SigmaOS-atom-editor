@@ -1,6 +1,6 @@
 ---
 name: sigmaos-atom-editor-maintenance
-description: Maintain SigmaOS-atom-editor (system): SigmaOS integration for Atom editor: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-atom-editor (system): SigmaOS integration for Atom editor: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-atom-editor Maintenance & Parity Skill
