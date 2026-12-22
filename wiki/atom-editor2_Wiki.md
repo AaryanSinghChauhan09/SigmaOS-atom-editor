@@ -4,7 +4,7 @@ SigmaOS integration for Atom editor: package management, config deployment, and 
 
 ## Component contract
 
-- **Provides:** app-manager:atom-editor
+- **Provides:** `app-manager:atom-editor`
 - **Maturity:** Implemented
 - **Language:** shell
 
