@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-atom-editor` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-atom-editor` |
 | **Kebab** | `atom-editor` |
-| **Description** | SigmaOS integration for Atom editor: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Atom editor: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

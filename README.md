@@ -1,6 +1,6 @@
 # SigmaOS-atom-editor
 
-- **Description:** SigmaOS integration for Atom editor: package management, config deployment, and CLI helpers.
+- **Description:** Integration for Atom editor: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
